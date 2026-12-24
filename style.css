@@ -1,0 +1,88 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #333;
+}
+
+header {
+    background: #263b80;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.hero {
+    background: #e5eaff;
+    padding: 80px 20px;
+}
+
+h2 {
+    color: #263b80;
+    margin-bottom: 20px;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #263b80;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+input, select {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    padding: 12px;
+    margin: 12px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.profiles {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profile {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+footer {
+    background: #263b80;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
