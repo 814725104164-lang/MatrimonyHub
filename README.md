@@ -37,3 +37,11 @@ MatrimonyHub is a frontend matrimony platform that allows users to register prof
 **Project Type:** Frontend Web Development
 
 **Purpose:** Web Development Internship Project
+
+## 📸 Project Screenshots
+
+### Homepage
+![MatrimonyHub Screenshot](Screenshot%202026-12-26%20102351.png)
+
+### Registration and Profiles
+![MatrimonyHub Screenshot](Screenshot%202026-12-26%20102431.png)
